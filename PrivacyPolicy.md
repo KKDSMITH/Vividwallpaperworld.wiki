@@ -29,7 +29,7 @@ Please note that the Application utilizes third-party services that have their o
 
 [Adjust](https://www.adjust.com/terms/privacy-policy)
 
-[Topon](https://help.toponad.com/docs/Privacy-Policy)
+[Applovin](https://www.applovin.com/privacy/)
 
 [Firebase](https://firebase.google.com/support/privacy)
 
